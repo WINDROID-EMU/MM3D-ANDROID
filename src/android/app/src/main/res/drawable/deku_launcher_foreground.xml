@@ -1,0 +1,1 @@
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:insetLeft="20%" android:insetRight="20%" android:insetTop="30%" android:insetBottom="30%"><bitmap android:src="@drawable/dekui_launcher_masks" android:gravity="fill" /></inset>

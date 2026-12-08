@@ -1,0 +1,509 @@
+{
+  "metadata_ids": [
+    "03f6",
+    "0477",
+    "0650",
+    "0651",
+    "0652",
+    "0653",
+    "0654",
+    "0655",
+    "0656",
+    "0657",
+    "0670",
+    "0679",
+    "06ac",
+    "06ad",
+    "06ae",
+    "06af",
+    "06b0",
+    "06b1",
+    "06b2",
+    "06b3",
+    "06b4",
+    "06b5",
+    "06b6",
+    "06b7",
+    "06b8",
+    "06b9",
+    "06ba",
+    "06bb",
+    "06c9",
+    "06ca",
+    "06cb",
+    "06cc",
+    "06cd",
+    "06ce",
+    "06cf",
+    "06d0",
+    "06d1",
+    "06d2",
+    "06d3",
+    "06d4",
+    "06d5",
+    "06d6",
+    "06d7",
+    "06d8",
+    "0770",
+    "0771",
+    "0772",
+    "0773",
+    "083f",
+    "0840",
+    "0841",
+    "0842",
+    "0843",
+    "0844",
+    "085b",
+    "085d",
+    "085e",
+    "0872",
+    "0880",
+    "0933",
+    "0a2a",
+    "0bc5",
+    "0bc6",
+    "0bc7",
+    "0bc8",
+    "0bc9",
+    "0bca",
+    "0bcb",
+    "0bcc",
+    "0bcd",
+    "0bce",
+    "0bcf",
+    "0bd0",
+    "0c3b",
+    "0c8c",
+    "109b",
+    "12db",
+    "12dc",
+    "12dd",
+    "12de",
+    "12df",
+    "12e0",
+    "1600",
+    "1612",
+    "1632",
+    "1634",
+    "1d03",
+    "1d04",
+    "1d11",
+    "1d12",
+    "1d13",
+    "1d14",
+    "1d15",
+    "1d16",
+    "2716",
+    "278e",
+    "2799",
+    "279a",
+    "279f",
+    "2871",
+    "29db",
+    "29dc",
+    "29f2",
+    "29f3",
+    "29f4",
+    "29f5",
+    "29f6",
+    "29f7",
+    "29f8",
+    "29f9",
+    "2b0b",
+    "2b5d",
+    "3466",
+    "3471",
+    "3478",
+    "3490",
+    "59d8"
+  ],
+  "literal_ids": [
+    "03f6",
+    "0477",
+    "0650",
+    "0651",
+    "0652",
+    "0653",
+    "0654",
+    "0655",
+    "0656",
+    "0657",
+    "066f",
+    "0670",
+    "0678",
+    "0679",
+    "067a",
+    "06ac",
+    "06ad",
+    "06ae",
+    "06af",
+    "06b0",
+    "06b1",
+    "06b2",
+    "06b3",
+    "06b4",
+    "06b5",
+    "06b6",
+    "06b7",
+    "06b8",
+    "06b9",
+    "06ba",
+    "06bb",
+    "06c9",
+    "06ca",
+    "06cb",
+    "06cc",
+    "06cd",
+    "06ce",
+    "06cf",
+    "06d0",
+    "06d1",
+    "06d2",
+    "06d3",
+    "06d4",
+    "06d5",
+    "06d6",
+    "06d7",
+    "06d8",
+    "0770",
+    "0771",
+    "0772",
+    "0773",
+    "083f",
+    "0840",
+    "0841",
+    "0842",
+    "0843",
+    "0844",
+    "085b",
+    "085d",
+    "085e",
+    "0872",
+    "0880",
+    "0933",
+    "0a2a",
+    "0bc5",
+    "0bc6",
+    "0bc7",
+    "0bc8",
+    "0bc9",
+    "0bca",
+    "0bcb",
+    "0bcc",
+    "0bcd",
+    "0bce",
+    "0bcf",
+    "0bd0",
+    "0c3b",
+    "0c3f",
+    "0c8c",
+    "1096",
+    "109a",
+    "109b",
+    "1275",
+    "1277",
+    "12db",
+    "12dc",
+    "12dd",
+    "12de",
+    "12df",
+    "12e0",
+    "14d4",
+    "14e5",
+    "15e9",
+    "15f3",
+    "1600",
+    "1602",
+    "1606",
+    "1612",
+    "1617",
+    "1626",
+    "162d",
+    "1632",
+    "1634",
+    "1d03",
+    "1d04",
+    "1d11",
+    "1d12",
+    "1d13",
+    "1d14",
+    "1d15",
+    "1d16",
+    "2716",
+    "278e",
+    "2799",
+    "279a",
+    "279f",
+    "27e2",
+    "2871",
+    "29db",
+    "29dc",
+    "29f2",
+    "29f3",
+    "29f4",
+    "29f5",
+    "29f6",
+    "29f7",
+    "29f8",
+    "29f9",
+    "2afa",
+    "2b0b",
+    "2b5d",
+    "3466",
+    "346f",
+    "3471",
+    "3473",
+    "3478",
+    "3482",
+    "3490",
+    "3497",
+    "34a5",
+    "59d8",
+    "59da",
+    "3528"
+  ],
+  "special_literals": {
+    "126f": {
+      "10": "20"
+    },
+    "1270": {
+      "90": "80"
+    },
+    "519d": {
+      "90": "80"
+    },
+    "2b5c": {
+      "10": "20"
+    }
+  },
+  "exempt_ids": [
+    "29d9",
+    "29da"
+  ],
+  "notes": "Prices only; quiz answers, bank transfers, sale proceeds, rewards and wallet capacities unchanged. Metadata fields are 10-bit values with 1023 sentinel.",
+  "shorten": {
+    "0654": [
+      {
+        "source_hash": "4e2926d9b87754d1",
+        "length": 35,
+        "text": "This bomb bag is made"
+      }
+    ],
+    "0656": [
+      {
+        "source_hash": "8432e77b4e509bed",
+        "length": 26,
+        "text": "Just got it in stock..."
+      }
+    ],
+    "066f": [
+      {
+        "source_hash": "392f15f85d10ca09",
+        "length": 19,
+        "text": "Won't ya buy a "
+      }
+    ],
+    "0678": [
+      {
+        "source_hash": "e359b9f2090ccb63",
+        "length": 18,
+        "text": "won't ya buy a "
+      }
+    ],
+    "0679": [
+      {
+        "source_hash": "8e60de7c46ada305",
+        "length": 22,
+        "text": "I'll sell one for "
+      }
+    ],
+    "067a": [
+      {
+        "source_hash": "8e60de7c46ada305",
+        "length": 22,
+        "text": "I'll sell one for "
+      }
+    ],
+    "085b": [
+      {
+        "source_hash": "70db29a5d1c2aa80",
+        "length": 9,
+        "text": "Umm..."
+      }
+    ],
+    "085d": [
+      {
+        "source_hash": "d59ea8aa6cf4ca08",
+        "length": 39,
+        "text": "Just you? Let's see...one adult..."
+      }
+    ],
+    "0bc9": [
+      {
+        "source_hash": "f835ca29f79f1ae8",
+        "length": 30,
+        "text": "worth it. It's helpful if"
+      }
+    ],
+    "0bcf": [
+      {
+        "source_hash": "7560fbcd1b2e7381",
+        "length": 26,
+        "text": "When you're low on energy"
+      }
+    ],
+    "12df": [
+      {
+        "source_hash": "bbbd1b0946b71c7a",
+        "length": 34,
+        "text": "Drink this when energy is low"
+      }
+    ],
+    "29f4": [
+      {
+        "source_hash": "05f396ebff0eceb8",
+        "length": 10,
+        "text": "Heh..."
+      }
+    ],
+    "59d8": [
+      {
+        "source_hash": "edbb75bcf776f6b3",
+        "length": 33,
+        "text": "Hey. Feel like goin' fishin'?"
+      }
+    ],
+    "59da": [
+      {
+        "source_hash": "a84c7fa4dcbc0311",
+        "length": 22,
+        "text": "Cool. That'll be "
+      }
+    ],
+    "0655": [
+      {
+        "source_hash": "99d2ce3074bcd796",
+        "length": 11,
+        "text": "Buy it"
+      }
+    ],
+    "0657": [
+      {
+        "source_hash": "99d2ce3074bcd796",
+        "length": 11,
+        "text": "Buy it"
+      }
+    ],
+    "0bca": [
+      {
+        "source_hash": "99d2ce3074bcd796",
+        "length": 11,
+        "text": "Buy it"
+      }
+    ],
+    "0bd0": [
+      {
+        "source_hash": "99d2ce3074bcd796",
+        "length": 11,
+        "text": "Buy it"
+      }
+    ],
+    "12e0": [
+      {
+        "source_hash": "99d2ce3074bcd796",
+        "length": 11,
+        "text": "Buy it"
+      }
+    ],
+    "29f5": [
+      {
+        "source_hash": "99d2ce3074bcd796",
+        "length": 11,
+        "text": "Buy it"
+      }
+    ],
+    "3466": [
+      {
+        "source_hash": "99d2ce3074bcd796",
+        "length": 11,
+        "text": "Buy it"
+      }
+    ],
+    "3490": [
+      {
+        "source_hash": "99d2ce3074bcd796",
+        "length": 11,
+        "text": "Buy it"
+      }
+    ],
+    "0477": [
+      {
+        "source_hash": "6a81bf0d30c2437e",
+        "length": 32,
+        "text": "...At this time of day"
+      }
+    ],
+    "0652": [
+      {
+        "source_hash": "c115aff6ad4dca02",
+        "length": 28,
+        "text": "These mouse-like bombs are"
+      }
+    ],
+    "0653": [
+      {
+        "source_hash": "b7e162b3aad79519",
+        "length": 13,
+        "text": "Buy them"
+      }
+    ],
+    "0bc5": [
+      {
+        "source_hash": "0c88721e8fc5ed60",
+        "length": 28,
+        "text": "But only a few are left."
+      }
+    ],
+    "0bc6": [
+      {
+        "source_hash": "b7e162b3aad79519",
+        "length": 13,
+        "text": "Buy them"
+      }
+    ],
+    "1612": [
+      {
+        "source_hash": "be94831cf3c71afd",
+        "length": 16,
+        "text": "I'll sell a "
+      }
+    ],
+    "1617": [
+      {
+        "source_hash": "6c253abb1e6707b4",
+        "length": 20,
+        "text": "I'll s-sell one "
+      }
+    ]
+  },
+  "rewrites": {
+    "3528": [
+      {
+        "source_hash": "0296dba278b864d7",
+        "length": 18,
+        "text": "Entry costs twice your "
+      },
+      {
+        "source_hash": "af63b24c8601a52e",
+        "length": 1,
+        "text": "."
+      },
+      {
+        "source_hash": "f61762664c1581e9",
+        "length": 22,
+        "text": "Choose with "
+      }
+    ]
+  }
+}
