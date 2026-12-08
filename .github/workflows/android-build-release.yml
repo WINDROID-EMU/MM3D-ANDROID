@@ -78,13 +78,16 @@ jobs:
             "cmake;3.30.5"
 
       - name: Prepare signing keystore (optional)
-        if: ${{ secrets.ANDROID_KEYSTORE_B64 != '' }}
         env:
           ANDROID_KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
         run: |
-          KEYSTORE_PATH="${RUNNER_TEMP}/release-keystore.jks"
-          printf '%s' "${ANDROID_KEYSTORE_B64}" | base64 --decode > "${KEYSTORE_PATH}"
-          echo "ANDROID_KEYSTORE_FILE=${KEYSTORE_PATH}" >> "${GITHUB_ENV}"
+          if [ -n "${ANDROID_KEYSTORE_B64:-}" ]; then
+            KEYSTORE_PATH="${RUNNER_TEMP}/release-keystore.jks"
+            printf '%s' "${ANDROID_KEYSTORE_B64}" | base64 --decode > "${KEYSTORE_PATH}"
+            echo "ANDROID_KEYSTORE_FILE=${KEYSTORE_PATH}" >> "${GITHUB_ENV}"
+          else
+            echo "ANDROID_KEYSTORE_B64 not set; using debug signing."
+          fi
 
       - name: Build Android APK and AAB
         env:
